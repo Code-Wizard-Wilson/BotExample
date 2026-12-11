@@ -1,9 +1,10 @@
+import os
 import telebot
 from telebot import TeleBot, types
 import sqlite3
 
 
-API_KEY = '6656804610:AAGg'
+API_KEY = os.environ["TELEGRAM_BOT_TOKEN"]
 ADMIN_IDS = [5034091401, 6942137366]
 CHANNEL_USERNAME = '@saidyshop'
 DATABASE_NAME = 'your_database.db'
